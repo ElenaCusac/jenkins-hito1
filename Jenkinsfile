@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Construyendo la aplicación'
+                echo 'Construyendo la aplicación después de un nuevo commit'
             }
         }
 
